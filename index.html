@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#FAF7F2"><title>Kita yang Nggak Pernah Benar-Benar Punya Judul</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=JetBrains+Mono:wght@400;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .memory-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem}.memory-controls{display:flex;gap:.45rem}.memory-controls button{width:38px;height:38px;border:1px solid #e9bdc5;border-radius:50%;background:#fffafa;color:#b84e67;cursor:pointer;font-size:1rem}.memory-controls button:hover{background:#fff0f2}.memory-rail{scrollbar-color:#9b9b9b transparent;scrollbar-width:auto}[hidden]{display:none!important}body::before,body::after{z-index:-1!important;pointer-events:none!important}button,[role="button"]{position:relative!important;z-index:999!important;pointer-events:auto!important}@media(max-width:650px){.memory-controls{display:none}}
+  </style>
+</head>
+<body>
+  <div class="progress-shell" aria-hidden="true"><span>BERAU</span><div class="progress-track"><i id="progress"></i><b id="plane">✈</b></div><span>BANDUNG</span></div>
+  <main id="story" hidden>
+    <header class="hero wrap">
+      <p class="status">● STATUS: OPEN (DO NOT CLOSE)</p>
+      <p class="eyebrow">BERAU, EAST KALIMANTAN → BANDUNG, WEST JAVA</p>
+      <h1>Kita yang Nggak Pernah<br><em>Benar-Benar Punya Judul</em></h1>
+      <p class="lede">Sebuah perjalanan kecil di Berau — Lima bab, beberapa malam, dan banyak hal kecil.</p>
+      <article class="dedication"><span>untuk Dilaaa</span><p>“Untuk Dilaaa, yang datang ke tengah debu tambang, suara radio, dan layar-layar yang tak pernah benar-benar diam — lalu, tanpa sadar, membuat hari-hari biasa punya warna dan suara yang berbeda. Semoga ketika dunia terasa berat di Bandung nanti, kamu ingat bahwa kamu pernah membawa banyak hangat ke sebuah sudut kecil di Berau.”</p><small>— BERAU —</small></article>
+    </header>
+
+    <section class="memories wrap fade"><div class="memory-heading"><div class="section-label">MEMORY MAP / SWIPE ME →</div><div class="memory-controls" aria-label="Geser memory map"><button type="button" data-action="memory-left" aria-label="Geser ke kiri">←</button><button type="button" data-action="memory-right" aria-label="Geser ke kanan">→</button></div></div><div class="memory-rail" id="memoryRail">
+      <article class="polaroid blue"><i>MOMENT #1 • BMO 1</i><div class="scribble">BMO 1 & RIC</div><p>Kemeja HMT, debu tambang, Hydrology yang perlu di-install, dan sleep mode yang terlalu meyakinkan.</p><span>zzZ · system awake</span></article>
+      <article class="polaroid orange"><i>MOMENT #2 • CHAT</i><div class="scribble">28 SEPT · 17:18</div><p>“hallow mas ekii” + Nailong, lalu Koka Ramen dan nobar Timnas di Oemah Kopi.</p><span>first ping received</span></article>
+      <article class="polaroid green"><i>MOMENT #3 • PEMPEK</i><div class="scribble">Pempek Bandara</div><p>Dress code sandal jepit, sarapan sambil Zoom, dan video Danau Toba sebelum kerja dimulai.</p><span>meeting: still delicious</span></article>
+      <article class="polaroid peach"><i>MOMENT #4 • TERATAI</i><div class="scribble">Tepian Teratai</div><p>Karaoke, mi ayam, pentol bakar sore, tongkang batu bara, lalu ketahuan Bang Billy.</p><span>sunset logged</span></article>
+      <article class="polaroid navy"><i>MOMENT #5 • SEAFOOD</i><div class="scribble">Seafood Celebes</div><p>Kepiting dibukakan, udang dikupaskan, dan es batu untuk nasi sebagai protokol makanan panas.</p><span>parking-lot handshake</span></article>
+    </div></section>
+
+    <section class="side-quest wrap fade" aria-labelledby="sideQuestTitle"><div class="side-quest-copy"><p class="section-label">PMO SIDE QUEST / 01</p><h2 id="sideQuestTitle">Buka catatan kecil Dila.</h2><p>Tiga kebiasaan Dila selama di PMO tersimpan di meja. Klik mana saja yang terasa paling “Dila”—bebas, tidak ada jawaban salah.</p></div><div class="quest-panel"><div class="quest-status"><span id="questCount">0/3</span><span id="questHint">bebas memilih</span></div><div class="quest-items"><button type="button" data-quest="laugh"><span>01</span><b>Jokes receh</b><small>gampang ketawa</small></button><button type="button" data-quest="coffee"><span>02</span><b>Kopi pagi</b><small>ritual sebelum mulai</small></button><button type="button" data-quest="ipad"><span>03</span><b>iPad</b><small>selalu dibawa</small></button></div><p id="questResult" class="quest-result" aria-live="polite"></p></div></section>
+
+    <section class="reader-section wrap fade" id="reader">
+      <div class="reader-head"><div><p class="section-label">THE READER / 06 BAGIAN</p><h2>Baca pelan-pelan.</h2></div><div class="reader-controls"><button type="button" id="mode" data-action="mode" aria-label="Ganti mode warna">◐ <span>Mode malam</span></button><button type="button" data-action="font-down" aria-label="Kecilkan font">A−</button><button type="button" data-action="font-up" aria-label="Besarkan font">A+</button><a class="pdf-button" href="assets/kita-yang-ngga-pernah-benar-benar-punya-judul.pdf" download>↓ Download PDF</a></div></div>
+      <nav id="tabs" class="chapter-tabs" aria-label="Daftar bab"></nav>
+      <article class="chapter-paper"><h3 class="reader-story-title">Kita yang Nggak Pernah Benar-Benar Punya Judul</h3><div class="chapter-meta"><span id="chapterName"></span><span id="readTime">≈ 5 min baca</span></div><div id="chapterText" class="chapter-text"></div><div class="chapter-nav"><button type="button" data-action="previous">← Bab Sebelumnya</button><button type="button" data-action="next">Bab Selanjutnya →</button></div></article>
+    </section>
+
+    <section class="letter-zone wrap fade"><div><p class="section-label">PRIVATE DELIVERY / BDO-0928</p><h2>Buka Kalau Kamu<br>Lagi Banyak Pikiran Yaa..</h2><p class="soft-copy">Buka saat tugas, revisi, atau hari-hari terasa terlalu penuh. Simpan kalimatnya pelan-pelan.</p></div><button type="button" data-action="envelope" id="envelope" class="envelope" aria-expanded="false" aria-controls="letter"><span class="wax">E → D</span><span class="flap"></span><small>Tap amplop untuk membuka surat</small></button><article id="letter" class="letter" hidden><p class="hand">Catatan yang Tertinggal</p><div id="letterContent"></div><button type="button" data-action="undo">↩ Tarik Surat Kembali (Undo)</button></article></section>
+
+    <div class="scrap-marquee" aria-label="Catatan kecil">NO PANIC • BMO 1 (PMO) TO BANDUNG • ES BATU BUAT NASI PANAS • IPAD ALWAYS ON • JANGAN LUPA ISTIRAHAT! •</div><section class="photobox fade"><div class="photo-card" data-action="flip-photo" id="photoCard" role="button" tabindex="0" aria-label="Balikkan photostrip"><div class="photo-front"><video class="photo-video" autoplay muted loop playsinline aria-label="Video kenangan Toph Box"><source src="assets/dila-memories.mp4" type="video/mp4"></video></div><div class="photo-back"><p>“Satu strip foto bersama seseorang yang terasa sangat singkat wkwkwk. See you later, Dila.”</p><span>— Eki Ardiansyah,<br>Mas-mas IT Engineer di PMO.</span></div></div><p class="tap-note">Tap foto untuk membalik</p></section>
+
+  <footer class="footer wrap"><p class="section-label">END OF TICKET — PESAN GACHA</p><p class="footer-invite">Masukkan satu koin ke mesin. Putar pelan-pelan, lalu ambil satu pesan kecil untuk skripsi, Mineplan, revisi, atau apapun hari Dila terasa capek.</p><section class="gacha-game" id="gachaGame" aria-label="Mesin gacha pesan penyemangat"><div class="gacha-topline"><span id="gachaCount">0 / 1 KOIN</span><span id="gachaStatus">MESIN SIAP</span></div><div class="gacha-globe" id="gachaGlobe"><span class="gacha-orbit orbit-a"></span><span class="gacha-orbit orbit-b"></span><span class="gacha-question">?</span></div><div class="gacha-slot" aria-hidden="true"><span id="gachaCoinVisual" class="gacha-coin-visual">🪙</span><i></i></div><p class="gacha-hint" id="gachaHint">Klik “Masukkan koin” dulu, ya.</p><div class="gacha-controls"><button type="button" id="gachaCoin" class="gacha-coin">🪙 Masukkan koin</button><button type="button" id="gachaSpin" class="gacha-spin" disabled>Putar mesin ✦</button></div><div id="gachaResult" class="gacha-result" aria-live="polite" hidden></div></section><p class="mono">Ⓒ Created by Eki Ardiansyah - November 2026 ( PMO ) </p></footer>
+  </main>
+  <aside class="music-widget" id="musicWidget" hidden><div class="bars" aria-hidden="true"><i></i><i></i><i></i></div><div class="track-info"><b id="trackTitle">Our Small World</b><small id="trackMeta">1/3 · Jigoo Radio</small></div><button id="prevTrack" aria-label="Lagu sebelumnya">⏮</button><button id="playPause" aria-label="Putar atau jeda musik">▶</button><button id="nextTrack" aria-label="Lagu berikutnya">⏭</button><input id="volume" aria-label="Volume" type="range" min="0" max="1" value="0.45" step="0.05"></aside>
+  <button class="pmo-fab" id="pmoFab" hidden>◉ <span>PMO Log</span></button><dialog id="pmo"><button class="close" data-close="pmo">×</button><p class="mono">PMO_MONITOR / LIVE</p><code>&gt; Status: Eki terdeteksi bersama Dila<br>(Aktivitas: Belum Terklasifikasi)<br><br>&gt; Saksi Tercatat: Pak Muhari, Bang Anca,<br>Bang Billy, Pasangan PT MTL<br><br>&gt; Food Alert: pastikan makanan nggak terlalu<br>panas & pedas. Siapkan es batu buat nasi!</code></dialog>
+  <dialog id="toast"><p>Gagal: Tombol Undo nggak tersedia di sistem Mas Eki. Udah telanjur, Dil WKWKWK.</p></dialog>
+  <section class="lock" id="lock"><div class="login-doodles" aria-hidden="true"><span>✦</span><span>›_</span><span>☕</span><span>♫</span><span>⌖</span><span>✧</span></div><div class="access-card"><img class="login-art" src="assets/login-friends.jpg" alt="Ilustrasi tiga sahabat berhijab tersenyum"><p class="mono">ACCESS CHECK • TICKET #0928</p><p class="ticket-route">TICKET #0928 • BERAU → BANDUNG</p><h2>Eits, siapa nih?</h2><p>Masukin password-nya dulu ya dillll, biar tiket yang sengaja nggak pernah di-close dari Berau ini kebuka.</p><form id="accessForm"><label>Password<input id="password" type="password" autocomplete="current-password" placeholder="••••••••" required></label><button type="button" id="reveal" aria-label="Lihat password">lihat</button><button type="submit">Buka & Putar Cerita</button></form><button class="hint" id="hint">Butuh clue?</button><small id="hintText" hidden>Nama panggilan dari IT PMO ada 5 huruf.</small><p class="access-error" id="accessError" role="alert"></p></div></section>
+  <section class="mood-gate" id="moodGate" hidden></section>
+  <section class="timeline-gate" id="timelineGate" hidden><div class="timeline-card"><div class="timeline-top"><div><p class="section-label">MEMORY TIMELINE / 07 MOMENTS</p><h2>Susun jalan ceritanya.</h2><p>Tarik kartu ke urutan yang benar. Di HP, tap kartu lalu tap slotnya.</p></div><span class="timeline-count" id="timelineCount">0/7</span></div><div class="timeline-board"><div class="timeline-slots" id="timelineSlots"><button type="button" class="timeline-slot" data-slot="0"><span>01</span><b>Taruh kartu di sini</b></button><button type="button" class="timeline-slot" data-slot="1"><span>02</span><b>Taruh kartu di sini</b></button><button type="button" class="timeline-slot" data-slot="2"><span>03</span><b>Taruh kartu di sini</b></button><button type="button" class="timeline-slot" data-slot="3"><span>04</span><b>Taruh kartu di sini</b></button><button type="button" class="timeline-slot" data-slot="4"><span>05</span><b>Taruh kartu di sini</b></button><button type="button" class="timeline-slot" data-slot="5"><span>06</span><b>Taruh kartu di sini</b></button><button type="button" class="timeline-slot" data-slot="6"><span>07</span><b>Taruh kartu di sini</b></button></div><div class="timeline-cards" id="timelineCards"><button type="button" draggable="true" data-card="software"><span>01</span><b>Software untuk garap magang</b><small>Awal mula IT PMO dan Mahasiswa Magang Interaksi.</small></button><button type="button" draggable="true" data-card="chat"><span>02</span><b>Chat pertama — 28 September, 17:18</b><small>“Via Whatsapp”</small></button><button type="button" draggable="true" data-card="ramen"><span>03</span><b>Koka Ramen & nobar Timnas</b><small>Jalan pertama kali dan ngobrol di luar urusan kerja.</small></button><button type="button" draggable="true" data-card="pempek"><span>04</span><b>Pempek Bandara</b><small>Dress code sandal jepit, makan, dan ngobrol santai.</small></button><button type="button" draggable="true" data-card="teratai"><span>05</span><b>Tepian Teratai</b><small>Karaoke, pasar malam yang kemaleman, lalu makan mi/bakso di Tepian Teratai.</small></button><button type="button" draggable="true" data-card="surat"><span>06</span><b>Surat sebelum pulang</b><small>Surat yang akhirnya benar-benar diberikan sebelum berpisah (gagal ditarik wkwkw).</small></button><button type="button" draggable="true" data-card="bandung"><span>07</span><b>Dila kembali ke Bandung</b><small>Perjalanan pulang yang membuat suasana berubah.</small></button></div></div><p id="timelineResult" class="timeline-result" aria-live="polite"></p><div class="timeline-actions"><button type="button" id="checkTimeline">Check order</button><button type="button" id="skipTimeline">Lewati memory timeline</button><button type="button" id="openNovel" hidden>Buka novel</button></div></div></section>
+  <!-- AUDIO SLOT: place jigoo-radio-our-small-world.mp3 beside this index file. -->
+  <!-- Playlist lokal: taruh file audio di folder assets lalu ubah daftar ini jika ingin menambah/mengganti lagu. -->
+  <audio id="audio" preload="metadata"></audio>
+  <script src="novel-data.js"></script><script src="app.js"></script>
+  <script>
+    /* Fallback for local file previews if the main script is interrupted. */
+    let fallbackChapter=0; const fallbackNames=['Bab 1','Bab 2','Bab 3','Bab 4','Bab 5','Penutup'];
+    function fallbackRender(){const name=fallbackNames[fallbackChapter],text=window.NOVEL_CHAPTERS?.[name]||'';document.querySelector('#chapterName').textContent=name.toUpperCase();document.querySelector('#chapterText').innerHTML='<p>'+text.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\n{2,}/g,'</p><p>').replace(/\n/g,' ')+'</p>';document.querySelectorAll('#tabs button').forEach((b,i)=>b.classList.toggle('active',i===fallbackChapter));document.querySelector('[data-action="previous"]').disabled=fallbackChapter===0;document.querySelector('[data-action="next"]').disabled=fallbackChapter===fallbackNames.length-1;}
+    document.addEventListener('click', function (event) {
+      if (window.__mainControlsReady) return;
+      if (event.__novelHandled) return;
+      const tab = event.target.closest('button[data-chapter]'); if(tab){fallbackChapter=Number(tab.dataset.chapter);fallbackRender();return;}
+      const button = event.target.closest('[data-action]');
+      if (!button) return;
+      const action = button.dataset.action;
+      if (action === 'previous' && fallbackChapter>0) {fallbackChapter--;fallbackRender();}
+      if (action === 'next' && fallbackChapter<fallbackNames.length-1) {fallbackChapter++;fallbackRender();}
+      if (action === 'mode') { document.body.classList.toggle('dark'); const label=document.querySelector('#mode span'); if(label) label.textContent=document.body.classList.contains('dark')?'Mode kertas':'Mode malam'; }
+      if (action === 'memory-left' || action === 'memory-right') { const rail=document.querySelector('#memoryRail'); if(rail) rail.scrollBy({left:(action==='memory-left'?-1:1)*rail.clientWidth*.82,behavior:'smooth'}); }
+      if (action === 'envelope') { const letter=document.querySelector('#letter'); if(letter){letter.hidden=!letter.hidden;button.setAttribute('aria-expanded',String(!letter.hidden));} }
+      if (action === 'flip-photo') document.querySelector('#photoCard')?.classList.toggle('flipped');
+      if (action === 'encourage') { const out=document.querySelector('#encouragement'); if(out) out.textContent='✦ “Pelan-pelan aja, Dil. Yang berat nggak harus selesai hari ini.”'; }
+    }, true);
+    if (!window.__mainControlsReady) {
+      /* Native fallback: runs only when app.js did not reach its control setup. */
+      const button = (selector) => document.querySelector(selector);
+      const showChapter = (index) => { fallbackChapter=Math.max(0,Math.min(fallbackNames.length-1,index)); fallbackRender(); };
+      const tabs = document.querySelector('#tabs');
+      if (!tabs.children.length) fallbackNames.forEach((name,index)=>{const b=document.createElement('button');b.type='button';b.dataset.chapter=index;b.textContent=name;tabs.append(b);});
+      tabs.querySelectorAll('button').forEach((b,index)=>b.onclick=()=>showChapter(index));
+      button('[data-action="previous"]').onclick=()=>showChapter(fallbackChapter-1);
+      button('[data-action="next"]').onclick=()=>showChapter(fallbackChapter+1);
+      button('[data-action="mode"]').onclick=()=>{document.body.classList.toggle('dark');button('#mode span').textContent=document.body.classList.contains('dark')?'Mode kertas':'Mode malam';};
+      button('[data-action="memory-left"]').onclick=()=>button('#memoryRail').scrollBy({left:-button('#memoryRail').clientWidth*.82,behavior:'smooth'});
+      button('[data-action="memory-right"]').onclick=()=>button('#memoryRail').scrollBy({left:button('#memoryRail').clientWidth*.82,behavior:'smooth'});
+      button('[data-action="envelope"]').onclick=()=>{const l=button('#letter');l.hidden=!l.hidden;};
+      button('[data-action="flip-photo"]').onclick=()=>button('#photoCard').classList.toggle('flipped');
+      button('[data-action="encourage"]')?.addEventListener('click',()=>{const out=button('#encouragement');if(out) out.textContent='✦ “Pelan-pelan aja, Dil. Yang berat nggak harus selesai hari ini.”';});
+      showChapter(0);
+    }
+  </script>
+</body></html>
